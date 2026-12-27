@@ -1,0 +1,20 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Local Firebase project credentials/config
+Quire/GoogleService-Info.plist
+
+# Node / Firebase tooling
+functions/node_modules/
+functions/.env*
+.firebase/
+.runtimeconfig.json
+
+# Cloudflare local state and secrets
+.wrangler/
+.dev.vars
+.env*
